@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Flash Canvas",
+  "description": "A high-performance AI image generation and editing studio powered by Gemini 2.5 Flash Image. Create stunning visuals from text or modify existing images with natural language commands.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
